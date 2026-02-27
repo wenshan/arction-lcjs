@@ -71,12 +71,12 @@
         "logarithmic"
     ],
     "homepage": "https://www.arction.com/lightningchart-js/",
-    "license": "SEE LICENSE IN LICENSE",
-    "author": "Arction Ltd.",
     "repository": {
         "type": "git",
         "url": "git@github.com:wenshan/arction-lcjs.git"
     },
+    "license": "SEE LICENSE IN LICENSE",
+    "author": "Arction Ltd.",
     "files": [
         "dist/lcjs.d.ts",
         "dist/lcjs.iife.js",
