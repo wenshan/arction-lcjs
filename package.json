@@ -1,6 +1,6 @@
 {
     "name": "@kuns-web/lcjs",
-    "version": "3.4.0",
+    "version": "3.4.1",
     "description": "A high-performance charting library.",
     "keywords": [
         "Arction",
@@ -97,7 +97,7 @@
     "main": "dist/lcjs.js",
     "types": "dist/lcjs.d.ts",
     "dependencies": {
-        "@arction/eventer": "^1.0.1",
+        "@kuns-web/eventer": "^1.0.2",
         "earcut": "^2.2.2",
         "immutable": "^4.0.0-rc.12"
     },
